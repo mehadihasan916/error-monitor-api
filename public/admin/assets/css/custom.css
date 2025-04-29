@@ -1,0 +1,125 @@
+/* From Uiverse.io by mrhyddenn */
+.custom-btn {
+  background: #fff;
+  border: none;
+  padding: 10px 20px;
+  display: inline-block;
+  font-size: 15px;
+  font-weight: 600;
+  width: 150px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transform: skew(-21deg);
+}
+
+.custom-btn span {
+  display: inline-block;
+  transform: skew(21deg);
+}
+
+.custom-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 100%;
+  left: 0;
+  background: rgb(20, 20, 20);
+  opacity: 0;
+  z-index: -1;
+  transition: all 0.5s;
+}
+
+.custom-btn:hover {
+  color: #fff;
+}
+
+.custom-btn:hover::before {
+  left: 0;
+  right: 0;
+  opacity: 1;
+}
+
+/* copy btn  */
+.copy-btn {
+  background: #fff;
+  border: none;
+  padding: 4px 4px;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  width: 60px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transform: skew(-21deg);
+}
+
+.copy-btn span {
+  display: inline-block;
+  transform: skew(21deg);
+}
+
+.copy-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 100%;
+  left: 0;
+  background: rgb(20, 20, 20);
+  opacity: 0;
+  z-index: -1;
+  transition: all 0.5s;
+}
+
+.copy-btn:hover {
+  color: #fff;
+}
+
+.copy-btn:hover::before {
+  left: 0;
+  right: 0;
+  opacity: 1;
+}
+
+/* delete btn  */
+.delete-btn {
+  background: #e9b3b3;
+  border: none;
+  padding: 4px 4px;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  width: 60px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transform: skew(-21deg);
+}
+
+.delete-btn span {
+  display: inline-block;
+  transform: skew(21deg);
+}
+
+.delete-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 100%;
+  left: 0;
+  background: rgb(219, 37, 37);
+  opacity: 0;
+  z-index: -1;
+  transition: all 0.5s;
+}
+
+.delete-btn:hover {
+  color: #fff;
+}
+
+.delete-btn:hover::before {
+  left: 0;
+  right: 0;
+  opacity: 1;
+}
